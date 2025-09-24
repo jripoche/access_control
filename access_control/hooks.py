@@ -5,6 +5,13 @@ app_description = "access_control"
 app_email = "ppaynat@magic-lemp.com"
 app_license = "mit"
 
+has_permission = {
+    "Project": "access_control.project_permission.has_permission",
+    "Task": "access_control.task_permission.has_permission",
+    "Project Update": "access_control.project_update_restriction.has_permission",
+    "Issue": "access_control.ticket_restriction.has_permission",
+}
+
 # Apps
 # ------------------
 
